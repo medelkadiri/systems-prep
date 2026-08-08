@@ -1,51 +1,69 @@
-# Systems, Kernel, Hypervisor & Security
+# Systems Programming — Kernel, Hypervisor, Security & Performance
 
-From-scratch implementations in C covering data structures, memory management, concurrency, kernel development, hypervisor internals, and security hardening.
+From-scratch implementations in C covering the full stack of low-level engineering: kernel internals, memory management, concurrency, virtualization, security hardening, and performance.
 
-Each module is self-contained with its own README, Makefile, and tests.
+Built module by module. Each one has clean code, tests, and documentation.
 
-## What's Inside
+---
 
-01-foundational-data-structures-and-algorithms/
-    Arrays, linked lists, hash tables, trees, heaps, graphs, sorting, searching.
+## What's Here
 
-02-memory-management-and-virtual-memory/
-    Physical page allocators, buddy systems, slab allocators, page-table walkers,
-    virtual address space management, demand paging.
+**01 — Data Structures & Algorithms** · `currently: linked list`
+Linked lists, hash tables, trees, heaps, graphs, sorting, searching.
 
-03-concurrency-and-lock-free-programming/
-    Spinlocks, mutexes, condition variables, RCU patterns, memory barriers,
-    lock-free queues, hazard pointers, atomic reference counting.
+**02 — Memory Management** · `not started`
+Page allocators, buddy systems, slabs, page tables, demand paging.
 
-04-operating-system-kernel-development/
-    Freestanding kernel: boot, GDT/IDT, interrupts, timer, memory manager,
-    scheduler, system calls, VFS layer.
+**03 — Concurrency** · `not started`
+Spinlocks, mutexes, RCU, memory ordering, lock-free structures.
 
-05-hypervisor-and-virtualization-development/
-    VMXON/VMXOFF, VMCS, VM-exit handling, EPT, guest memory isolation,
-    virtual devices, vCPU management.
+**04 — Kernel Development** · `not started`
+Boot, interrupts, scheduling, memory, syscalls, VFS.
 
-06-kernel-security-hardening/
-    Stack canaries, KASLR, W^X, safe arithmetic, hardened allocators,
-    input validation, coverage-guided fuzzing.
+**05 — Virtualization** · `not started`
+VT-x/SVM, VMCS, VM exits, EPT/NPT, guest memory, vCPUs.
 
-07-integration-tests-and-system-experiments/
-    End-to-end tests, QEMU boot tests, benchmarks, leak detection, stress tests.
+**06 — Security Hardening** · `not started`
+Stack protection, KASLR, W^X, safe parsing, fuzzing.
 
-docs/         Design docs, learning notes, security notes, references.
-scripts/      Build, test, QEMU, and formatting automation.
-tools/        Host-side debugging and inspection utilities.
+**07 — Testing & Experiments** · `not started`
+QEMU tests, benchmarks, stress tests, debugging.
 
-## Getting Started
+---
 
+## Build & Run
+
+```bash
 git clone git@github.com:medelkadiri/systems-prep.git
-cd systems-prep/01-foundational-data-structures-and-algorithms
+cd systems-prep/01-foundational-data-structures-and-algorithms/linked-list
 make
 make test
+```
+
+Each module is self-contained with its own Makefile and README.
+
+---
+
+## Layout
+
+```
+01-foundational-data-structures-and-algorithms/
+02-memory-management-and-virtual-memory/
+03-concurrency-and-lock-free-programming/
+04-operating-system-kernel-development/
+05-hypervisor-and-virtualization-development/
+06-kernel-security-hardening/
+07-integration-tests-and-system-experiments/
+docs/        Design documents, notes, references
+scripts/     Build and test automation
+tools/       Debugging and inspection utilities
+```
+
+---
 
 ## Contributing
 
-Issues and PRs welcome.
+Found a bug or want to improve something — open an issue or PR.
 
 ## License
 
