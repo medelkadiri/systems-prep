@@ -1,16 +1,36 @@
+# ===== signing keys: NEVER commit =====
+*.priv
+*.pem
+*.key
+*.der
+*.crt
+mok-keys/
+**/keys/
+
+# ===== kernel build artifacts =====
+*.ko
 *.o
-*.d
+*.mod
+*.mod.c
+*.mod.o
+*.symvers
+*.order
+*.a
+*.su
+*.dwo
+.*.cmd
+.tmp_versions/
+Module.symvers
+modules.order
+
+# ===== compiled userspace binaries (no extension) =====
+*.out
 *.elf
-*.bin
-*.iso
-*.img
-build/
-out/
-.vscode/settings.json
-*.swp
+01-foundational-data-structures-and-algorithms/linked-list/test
+
+# ===== editor / OS noise =====
 *~
+*.swp
+.vscode/
 .idea/
 .DS_Store
-Thumbs.db
-core
-vgcore.*
